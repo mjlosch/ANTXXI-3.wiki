@@ -29,6 +29,6 @@ and then
     u2(i0) = u1(i0);
     uini(:,j,i) = u2;
 ```
-For some reason this is different for `vini` and may need to change.
+Correction was done for 'vini' and it is now interpolated in the same way as 'uini'.
 
 ## BGC-parameters
