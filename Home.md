@@ -2,6 +2,8 @@ Welcome to the ANTXXI-3 wiki!
 
 # Interpolate initial conditions
 
+create a common grid with [create_grid.m](https://github.com/mjlosch/ANTXXI-3/blob/ying_work/create_grid.m)
+
 ## Temperature and salinity
 [ctd2init.m](https://github.com/mjlosch/ANTXXI-3/blob/ying_work/CTDall/ctd2init.m)
 ### interpolate vertically
@@ -15,7 +17,7 @@ Welcome to the ANTXXI-3 wiki!
     tinit(:,:,k) = tmp2;
 ```
 
-There seems to be incomplete data so that the horizontal inter/extrapolation leads to funny corners.
+There seems to be incomplete data so that the horizontal inter/extrapolation leads to funny corners. This is now fixed by adjusting the domain boundaries in [create_grid.m](https://github.com/mjlosch/ANTXXI-3/blob/ying_work/create_grid.m) (make domain a little smaller, so that GRID-5 casts are (hopefully still) within grid cell but enclose all C-points of the grid. Further, vertical interpolation includes extrapolation.
 
 ## Velocity
 Based on Boris Cisewski's stream function we first
@@ -29,6 +31,8 @@ and then
     u2(i0) = u1(i0);
     uini(:,j,i) = u2;
 ```
-Correction was done for 'vini' and it is now interpolated in the same way as 'uini'.
+- Correction was done for 'vini' and it is now interpolated in the same way as 'uini'.
+- Use [create_grid.m](https://github.com/mjlosch/ANTXXI-3/blob/ying_work/create_grid.m) and add extra horizontal interpolation with method=`nearest` to avoid NaNs along the bounardies
+
 
 ## BGC-parameters
