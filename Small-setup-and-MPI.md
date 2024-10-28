@@ -1,4 +1,3 @@
-# Small setup and MPI
 The setup is small (42 x 54 x 30 grid points). On Martin's MacBook with an ARM M1 chip it runs in less that 2min for 39 day run with a 600sec timestep (5616 time steps). Parallisation speeds this up a by almost a factor of 3 (for 2x2 tiles); for 2x3 tiles, the additional speedup is minimal:
 ```
 (base) bkli04m056::run (main)> gettime all stdout.*
