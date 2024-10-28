@@ -32,7 +32,9 @@ and then
     uini(:,j,i) = u2;
 ```
 - Correction was done for 'vini' and it is now interpolated in the same way as 'uini'.
-- Use [create_grid.m](https://github.com/mjlosch/ANTXXI-3/blob/ying_work/create_grid.m) and add extra horizontal interpolation with method=`nearest` to avoid NaNs along the bounardies
+- Use [create_grid.m](https://github.com/mjlosch/ANTXXI-3/blob/ying_work/create_grid.m) and add extra horizontal interpolation with method=`nearest` to avoid NaNs along the boundaries
 
+## Forcing fields
+https://github.com/mjlosch/ANTXXI-3/metdata/antxxi-3.poldat contains 10m wind velocity, 2m air temperature, specific humidity,, air pressure, downward shortwave radiation and precipitation. Cloud cover is saved in https://github.com/mjlosch/ANTXXI-3/metdata/antxxi-3.dat. Downward longwave radiation is calculated based on cloud cover and air temperature with prep_forcing.m (https://github.com/mjlosch/ANTXXI-3/blob/ying_work/prep_forcing.m).
 
 ## BGC-parameters
