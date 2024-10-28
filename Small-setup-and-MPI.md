@@ -10,5 +10,5 @@ On `albedo` we found that the models runs for 133 seconds and with 4cpu about tw
 ```
 albedo0::run (main)> gettime_s all STDOUT.4cpu STDOUT.1cpu
                    STDOUT.1cpu: User/System/Wall clock time (sec):     129.26      0.00    133.34
-                   STDOUT.ecpu: User/System/Wall clock time (sec):      67.70      0.00     69.69
+                   STDOUT.4cpu: User/System/Wall clock time (sec):      67.70      0.00     69.69
 ```
