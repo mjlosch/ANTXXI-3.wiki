@@ -6,7 +6,7 @@ bkli04m056::run (main)> gettime all stdout.*
                    stdout.6cpu: User/System/Wall clock time:      32.64 sec      0.37 sec     33.07 sec
 ```
 
-On `albedo` we found that the models runs for 133 seconds and with 4cpu about twice as fast:
+On `albedo` we found that the model runs for 133 seconds and with 4cpu about twice as fast:
 ```
 albedo0::run (main)> gettime_s all STDOUT.4cpu STDOUT.1cpu
                    STDOUT.1cpu: User/System/Wall clock time (sec):     129.26      0.00    133.34
